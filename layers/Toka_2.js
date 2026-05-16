@@ -1,0 +1,1 @@
+var json_Toka_2 = {"type":"FeatureCollection","name":"Toka_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"označitev":null,"Točka":"NLB"},"geometry":{"type":"Point","coordinates":[14.59466260763573,46.139737951959674]}}]}
